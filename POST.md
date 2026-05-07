@@ -3,7 +3,7 @@ title: "From Zero to AWS Infrastructure: My First Terraform Assignment"
 published: true
 description: "A hands-on walkthrough of provisioning a complete AWS network and EC2 instance using Terraform — VPC, subnets, routing, security groups, and more."
 tags: terraform, aws, iac, devops
-cover_image: https://images.unsplash.com/photo-1667372393119-3d4c48d07fc9?w=1000
+cover_image: https://github.com/user-attachments/assets/e299293d-3cf2-4ead-a940-fb7c4b67be3f
 ---
 
 Infrastructure as Code changed the way I think about cloud resources. Instead of clicking through the AWS console, I can describe my entire environment in code, version it with Git, and reproduce it in minutes. This post walks through my first Terraform assignment — provisioning a real, working AWS environment from scratch.

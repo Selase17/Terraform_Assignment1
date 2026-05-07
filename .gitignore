@@ -1,0 +1,30 @@
+# Local .terraform directory (downloaded providers - can be large)
+.terraform/
+
+# Terraform lock file (COMMIT this - pins provider versions)
+# .terraform.lock.hcl
+
+# State files (contain sensitive data - use remote state for teams)
+terraform.tfstate
+terraform.tfstate.backup
+
+# tfvars files (may contain secrets - be selective)
+*.tfvars
+*.tfvars.json
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Override files (local overrides - not for sharing)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Plan files (binary - regenerate with terraform plan)
+*.tfplan
+
+# CLI config file
+.terraformrc
+terraform.rc
